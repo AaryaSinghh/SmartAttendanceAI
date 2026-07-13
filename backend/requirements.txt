@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+opencv-python
+face-recognition
+pillow
+numpy
